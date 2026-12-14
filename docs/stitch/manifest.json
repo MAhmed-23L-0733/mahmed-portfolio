@@ -1,0 +1,37 @@
+{
+  "projectId": "8684183917821181234",
+  "projectName": "projects/8684183917821181234",
+  "title": "M Ahmed — Editorial Full Stack Portfolio",
+  "designSystemId": "assets/130dcdadc2d74a6997e7d779cae5a041",
+  "designMdScreenId": "10266493729912321090",
+  "screens": [
+    {
+      "key": "hero",
+      "screenId": "b9b260c1dc9e4519a5f4fcd3a019ea67",
+      "title": "M Ahmed — Editorial Hero (Light Mode)",
+      "htmlPath": "docs/stitch/hero.html",
+      "shaderScreenId": "61597bb049224b618c49e4c9aeade3e5",
+      "shaderHtmlPath": "docs/stitch/hero-shader.html"
+    },
+    {
+      "key": "story",
+      "screenId": "f636029d958e436ab3dfb16338598db3",
+      "title": "M Ahmed — Editorial Story Spread (Light Mode)",
+      "htmlPath": "docs/stitch/story.html",
+      "shaderScreenId": "3197e29613a940f484259f5f1e6790d5",
+      "shaderHtmlPath": "docs/stitch/story-shader.html"
+    },
+    {
+      "key": "projects",
+      "screenId": "1c3fb12f2a034a4b9f5d0ad84bfefb9c",
+      "title": "M Ahmed — Selected Projects (Light Mode)",
+      "htmlPath": "docs/stitch/projects.html"
+    },
+    {
+      "key": "footer",
+      "screenId": "44e67c7e903a447994fea28292c313e2",
+      "title": "M Ahmed — Monumental Editorial Footer (Light Mode)",
+      "htmlPath": "docs/stitch/footer.html"
+    }
+  ]
+}
